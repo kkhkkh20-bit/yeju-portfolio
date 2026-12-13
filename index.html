@@ -52,7 +52,7 @@ nav a:hover, .linkbtn:hover, #profile a:hover { color:var(--accent) }
 .eyebrow { color:var(--accent) }
 .bio h1 { font:normal clamp(66px,8.6vw,130px)/1 var(--serif); letter-spacing:-.075em; margin:15px 0 32px }
 .bio h1 i { color:var(--accent) }
-.byline, .actions, .caption, .resume-tools { display:flex; align-items:center; gap:20px }
+.byline, .actions, .caption { display:flex; align-items:center; gap:20px }
 .byline img { width:80px; height:auto; mix-blend-mode:multiply }
 .byline strong { display:block; font-size:22px; font-weight:500; letter-spacing:.08em }
 .byline span { font-size:14px; color:#58534e }
@@ -64,7 +64,7 @@ nav a:hover, .linkbtn:hover, #profile a:hover { color:var(--accent) }
 #featured { display:block; margin:auto; width:72%; transform:rotate(-3deg); transition:transform .3s; cursor:zoom-in }
 #featured:hover { transform:rotate(0) }
 #featured img { display:block; width:100%; aspect-ratio:3/4; object-fit:contain; filter:drop-shadow(5px 9px 8px #46372d38) }
-.caption, .resume-tools { justify-content:space-between }
+.caption { justify-content:space-between }
 .caption { margin-top:5%; font:italic 20px var(--serif); white-space:pre }
 .caption button { font:22px var(--sans); width:44px; height:48px }
 .caption button:hover { color:var(--accent) }
@@ -80,11 +80,8 @@ nav a:hover, .linkbtn:hover, #profile a:hover { color:var(--accent) }
 #profile .section-title { display:flex }
 #profile .section-title span, #profile dt { color:var(--accent); font-size:13px }
 #profile p { margin-bottom:0 }
-.resume-tools { margin-bottom:16px; flex-wrap:wrap }
-.print-options { display:flex; align-items:center; flex-wrap:wrap; gap:10px 18px }
+#profile > .eyebrow { margin-bottom:16px }
 .actions { flex-wrap:wrap; gap:10px 18px }
-.print-options a { color:var(--muted); font-size:12px; letter-spacing:.03em; padding:10px 0 }
-.print-options a:hover { text-decoration:underline; text-underline-offset:4px }
 #contact a { overflow-wrap:anywhere }
 @media screen and (max-width:850px) {
   .hero { gap:4%; padding:32px 0 }
@@ -104,7 +101,6 @@ nav a:hover, .linkbtn:hover, #profile a:hover { color:var(--accent) }
   #featured { width:65% }
   .category .catphoto { aspect-ratio:1.12 }
   .catbody h3 { font-size:13px }
-  .resume-tools { gap:5px }
   .eyebrow { font-size:10px; letter-spacing:.12em }
   .linkbtn { font-size:11px; letter-spacing:0 }
 }
@@ -112,24 +108,6 @@ nav a:hover, .linkbtn:hover, #profile a:hover { color:var(--accent) }
   .topbar .right { gap:8px }
   nav a { font-size:11px }
   .brand { letter-spacing:0 }
-}
-@page { size:A4; margin:15mm }
-@media print {
-  body { background:white }
-  .wrap { padding:0 }
-  .topbar, .bottomfoot, .actions, .showcase, #collections, #archive, .resume-tools, #viewer { display:none }
-  .hero { display:block; padding:0 }
-  .bio { position:relative; padding-right:120px }
-  .bio h1 { font-size:44px; margin:4px 0 }
-  .byline img { position:absolute; right:0; top:0; width:105px }
-  .byline strong { display:inline; margin-right:12px; font-size:16px }
-  .bio p { max-width:none; font-size:12px; margin:10px 0 0 }
-  #profile { font-size:12px; line-height:1.55 }
-  #profile h2 { font-size:26px }
-  #profile section { padding:16px 0 20px; grid-template-columns:22% 1fr; gap:3% }
-  #profile li { padding:11px 0; grid-template-columns:110px 1fr; gap:8px; break-inside:avoid }
-  #profile h3 { font-size:13px }
-  #profile li p, #profile h3 span, #profile .period, #profile dt, #profile .section-title span { font-size:11px }
 }
 </style>
 </head>
@@ -161,13 +139,7 @@ nav a:hover, .linkbtn:hover, #profile a:hover { color:var(--accent) }
 </section>
 <section class="section" id="collections" aria-labelledby="cathead"><div class="section-heading"><div><h2 id="cathead">Collections</h2></div><a href="#archive" class="linkbtn">전체 132점 보기 ↘</a></div><div class="category-grid" id="categories"></div></section>
 <article id="profile" aria-label="김예주 이력서">
-  <div class="resume-tools">
-    <span class="eyebrow">Designer Résumé</span>
-    <div class="print-options">
-      <a href="Kim_Ye_Ju_Resume.pdf" target="_blank" rel="noopener">이력서 PDF ↗</a>
-      <a href="Kim_Ye_Ju_A4.pdf" target="_blank" rel="noopener">포트폴리오 PDF ↗</a>
-    </div>
-  </div>
+  <div class="eyebrow">Designer Résumé</div>
 <section>
   <div class="section-title"><h2>Experience</h2><span>총 경력 10년 10개월</span></div>
   <ol>
