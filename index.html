@@ -83,8 +83,8 @@ nav a:hover, .linkbtn:hover, #profile a:hover { color:var(--accent) }
 .resume-tools { margin-bottom:16px; flex-wrap:wrap }
 .print-options { display:flex; align-items:center; flex-wrap:wrap; gap:10px 18px }
 .actions { flex-wrap:wrap; gap:10px 18px }
-.print-link { color:var(--accent); border-color:currentColor; font-weight:600 }
-.print-link:hover { text-decoration:underline; text-underline-offset:4px }
+.print-options a { color:var(--muted); font-size:12px; letter-spacing:.03em; padding:10px 0 }
+.print-options a:hover { text-decoration:underline; text-underline-offset:4px }
 #contact a { overflow-wrap:anywhere }
 @media screen and (max-width:850px) {
   .hero { gap:4%; padding:32px 0 }
@@ -150,7 +150,6 @@ nav a:hover, .linkbtn:hover, #profile a:hover { color:var(--accent) }
     </div>
     <p>동대문 도매시장에서 옷을 판매하며 고객이 어떤 옷을 찾는지 배웠습니다. 이후 디오트와 apM에서 의류를 디자인하고, 브랜드와 온라인 쇼핑몰의 주문 제작을 맡았습니다.</p>
     <div class="actions"><a class="primary" href="#collections">컬렉션 보기 <span>↓</span></a><a class="linkbtn" href="#profile">이력서 보기 ↓</a>
-      <a class="linkbtn print-link" href="Kim_Ye_Ju_A4.pdf" target="_blank" rel="noopener" aria-label="면접용 9쪽 인쇄 PDF 새 창에서 열기">면접용 9쪽 인쇄 ↗</a>
     </div>
   </div>
   <div class="showcase" aria-label="대표 작품">
@@ -165,8 +164,8 @@ nav a:hover, .linkbtn:hover, #profile a:hover { color:var(--accent) }
   <div class="resume-tools">
     <span class="eyebrow">Designer Résumé</span>
     <div class="print-options">
-      <button class="linkbtn" onclick="window.print()">이력서만 인쇄</button>
-      <a class="linkbtn print-link" href="Kim_Ye_Ju_A4.pdf" target="_blank" rel="noopener">이력서 + 대표작 8점 인쇄용 PDF ↗</a>
+      <a href="Kim_Ye_Ju_Resume.pdf" target="_blank" rel="noopener">이력서 PDF ↗</a>
+      <a href="Kim_Ye_Ju_A4.pdf" target="_blank" rel="noopener">포트폴리오 PDF ↗</a>
     </div>
   </div>
 <section>
